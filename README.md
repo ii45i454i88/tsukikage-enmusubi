@@ -4,6 +4,8 @@
 
 **🌐 点开即玩：[https://ii45i454i88.github.io/tsukikage-enmusubi/](https://ii45i454i88.github.io/tsukikage-enmusubi/)**
 
+**🇨🇳 国内镜像（花生壳文件托管，国内线路）：[https://gicp.fun/s/r3z8t5/](https://gicp.fun/s/r3z8t5/)** —— 镜像当前为 V4.2.7 网页版构建，最新 V4.3.1 以 GitHub Pages 为准。
+
 本仓库只存放 GitHub Pages 静态站点文件，推送到 `main` 后 Pages 自动重新发布。当前线上版本：**V4.3.1**。
 
 | 目录 / 文件 | 说明 |
