@@ -4,14 +4,14 @@
 
 **🌐 点开即玩：[https://ii45i454i88.github.io/tsukikage-enmusubi/](https://ii45i454i88.github.io/tsukikage-enmusubi/)**
 
-**🇨🇳 国内镜像（花生壳文件托管，国内线路）：[https://gicp.fun/s/r3z8t5/](https://gicp.fun/s/r3z8t5/)** —— 镜像当前为 V4.2.7 网页版构建，最新 V4.3.1 以 GitHub Pages 为准。
+国内镜像（花生壳文件托管 · V4.2.7）：https://gicp.fun/s/r3z8t5/
 
-本仓库只存放 GitHub Pages 静态站点文件，推送到 `main` 后 Pages 自动重新发布。当前线上版本：**V4.3.1**。
+本仓库只存放 GitHub Pages 静态站点文件，推送到 `main` 后 Pages 自动重新发布。当前线上版本：**V5.0.0**。
 
 | 目录 / 文件 | 说明 |
 |---|---|
 | `index.html` | 网页外壳：加载 WebGL 画布、挂载网页端语音面板 |
-| `Build/` | Unity WebGL 构建（`Build_WebGL_431.*`，Brotli 压缩 + JS 解压兜底） |
+| `Build/` | Unity WebGL 构建（`Build_WebGL_500.*`，Brotli 压缩 + JS 解压兜底） |
 | `TemplateData/` | Unity WebGL 模板样式与图标 |
 | `tts/` | 网页端 TTS 语音面板：`tts-main.js`、`tts-ui.css`、`edge_voices.json`（edge-tts 全声线表）、`edge/`（浏览器端 edge-tts） |
 | `.nojekyll` | 关闭 Jekyll 处理，按原样发布静态文件 |
